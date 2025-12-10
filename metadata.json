@@ -1,0 +1,5 @@
+{
+  "name": "Parx Racing Predictor AI",
+  "description": "An advanced horse racing prediction engine optimized for Parx Racing. Upload race programs to run Monte Carlo simulations and analyze win probabilities.",
+  "requestFramePermissions": []
+}
